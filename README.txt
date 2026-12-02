@@ -1,0 +1,1 @@
+Nelinky cestičky – 4 namluvené hlášky. Nahrajte obsah složky včetně audio do kořene repozitáře. GitHub Pages: main / (root). Večer má zatím pouze univerzální hlášku před cílem; ostatní kroky jsou bez hlasu. Nahrávky jsou lokální. Další lze doplnit po obnově limitu.

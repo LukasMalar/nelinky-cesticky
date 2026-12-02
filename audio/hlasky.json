@@ -1,0 +1,73 @@
+{
+  "welcome": [
+    "Ahoj! Pojďme spolu projít cestičku."
+  ],
+  "evening": [
+    "Celou cestičku máme za sebou. Dobrou noc a krásné sny!",
+    "A je hotovo. Teď už nás čeká postýlka. Dobrou noc!"
+  ],
+  "out": [
+    "Hurá! Všechno máme připravené. Jdeme ven!",
+    "Povedlo se nám projít celou cestičku. Můžeme vyrazit!"
+  ],
+  "0": [
+    "Večeři máme za sebou!",
+    "Tak, a po večeři je hotovo."
+  ],
+  "1": [
+    "Večerníček skončil, pokračujeme.",
+    "A teď se podíváme na další obrázek."
+  ],
+  "2": [
+    "Čůrání je hotové!",
+    "Tak, další zastávku máme za sebou."
+  ],
+  "3": [
+    "Koupání se povedlo!",
+    "A jsme vykoupaní!"
+  ],
+  "4": [
+    "Pyžámko už máš na sobě!",
+    "V pyžámku je nám hezky."
+  ],
+  "5": [
+    "Zoubky jsou vyčištěné!",
+    "Jé, zoubky už máme čisté!"
+  ],
+  "6": [
+    "Ponožky už jsou na nohou!",
+    "Jé, ponožky už máme!"
+  ],
+  "7": [
+    "Kalhoty jsou oblečené!",
+    "Tak, kalhoty máme hotové!"
+  ],
+  "8": [
+    "Tričko je na sobě!",
+    "Tričko už máme!"
+  ],
+  "9": [
+    "Mikinu máme hotovou!",
+    "A mikina je na místě!"
+  ],
+  "10": [
+    "Bunda je oblečená!",
+    "Tak, a bundička je hotová!"
+  ],
+  "11": [
+    "Čepice už je na hlavě!",
+    "Hlavička je v teple!"
+  ],
+  "12": [
+    "Nákrčník je na místě!",
+    "Krk už máme pěkně v teple."
+  ],
+  "13": [
+    "Rukavice máme!",
+    "Ruce už jsou v teple!"
+  ],
+  "14": [
+    "Boty jsou obuté!",
+    "Boty už máme na nohou!"
+  ]
+}
